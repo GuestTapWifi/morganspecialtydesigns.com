@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morgan Specialty Designs, LLC | NFC-Enabled Products from Dallas, Texas</title>
+  <meta name="description" content="Morgan Specialty Designs, LLC is a Dallas, Texas company that designs and makes NFC-enabled products, starting with GuestTap, the tap-to-join Wi-Fi card for hosts, rentals, and small businesses.">
+  <meta name="theme-color" content="#1E4FBF">
+  <link rel="canonical" href="https://morganspecialtydesigns.com/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Morgan Specialty Designs">
+  <meta property="og:title" content="Morgan Specialty Designs, LLC | Thoughtful products. Simple connections.">
+  <meta property="og:description" content="A Dallas, Texas company designing and making NFC-enabled products, starting with GuestTap. Guests tap their phone to join your Wi-Fi with no typing passwords.">
+  <meta property="og:url" content="https://morganspecialtydesigns.com/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Morgan Specialty Designs, LLC">
+  <meta name="twitter:description" content="A Dallas, Texas company designing and making NFC-enabled products, starting with GuestTap.">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"Morgan Specialty Designs","legalName":"Morgan Specialty Designs, LLC","url":"https://morganspecialtydesigns.com/","email":"jonathan@morganspecialtydesigns.com","address":{"@type":"PostalAddress","addressLocality":"Dallas","addressRegion":"TX","addressCountry":"US"}}
+  </script>
+  <style>
+    :root {
+      --cobalt: #1E4FBF;
+      --cobalt-dark: #173D99;
+      --navy: #0F2A6B;
+      --ink: #1E293B;
+      --text: #334155;
+      --muted: #475569;
+      --line: #CBD5E1;
+      --line-soft: #E2E8F0;
+      --bg: #F1F5F9;
+      --white: #FFFFFF;
+      --radius: 20px;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+    img, svg { display: block; max-width: 100%; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3 { color: var(--ink); line-height: 1.12; letter-spacing: -0.03em; }
+    a { color: var(--cobalt); }
+    a:focus-visible { outline: 3px solid var(--cobalt); outline-offset: 4px; border-radius: 4px; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .skip {
+      position: absolute; left: 16px; top: -80px; z-index: 20;
+      background: var(--white); padding: 10px 16px; border-radius: 8px;
+    }
+    .skip:focus { top: 12px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(255,255,255,.96);
+      border-bottom: 1px solid var(--line-soft);
+    }
+    .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand {
+      display: inline-flex; align-items: center; gap: 12px;
+      color: var(--ink); text-decoration: none;
+      font-size: 1.12rem; font-weight: 750; font-weight: 700; letter-spacing: -.025em;
+    }
+    .brand img { width: 36px; height: 36px; flex: none; }
+    nav ul { display: flex; align-items: center; gap: 32px; list-style: none; padding: 0; margin: 0; }
+    nav a { display: inline-block; padding: 8px 0; color: var(--text); text-decoration: none; font-size: .98rem; font-weight: 600; }
+    nav a:hover { color: var(--cobalt); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      min-height: 50px; padding: 12px 24px; border-radius: 12px;
+      border: 1px solid transparent; font-size: 1rem; font-weight: 650; font-weight: 600;
+      line-height: 1.3; text-decoration: none; transition: background-color .15s, border-color .15s;
+    }
+    .btn-primary { background: var(--cobalt); color: #fff; }
+    .btn-primary:hover { background: var(--cobalt-dark); }
+    .btn-secondary { background: #fff; color: var(--ink); border-color: var(--line); }
+    .btn-secondary:hover { border-color: var(--cobalt); color: var(--cobalt); }
+
+    .hero { display: grid; grid-template-columns: 1.12fr .88fr; gap: 48px; align-items: center; padding: 88px 0 88px; }
+    .eyebrow {
+      display: block; margin-bottom: 16px;
+      color: var(--cobalt); font-size: .8rem; font-weight: 700;
+      letter-spacing: .12em; text-transform: uppercase;
+    }
+    h1 { font-size: clamp(2.8rem, 4.8vw, 4.25rem); line-height: 1.02; letter-spacing: -.05em; font-weight: 750; font-weight: 800; }
+    h1 span { color: var(--cobalt); display: block; }
+    .lede { margin-top: 28px; font-size: 1.22rem; line-height: 1.6; max-width: 34rem; }
+    .hero-sub { margin-top: 14px; color: var(--muted); max-width: 32rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+
+    .hero-art {
+      position: relative; overflow: hidden;
+      background: var(--cobalt); border-radius: 28px;
+      padding: 48px 32px 28px; color: #fff;
+      isolation: isolate;
+    }
+    .hero-art::before, .hero-art::after {
+      content: ""; position: absolute; z-index: -1;
+      border: 1px solid rgba(255,255,255,.2); border-radius: 50%;
+      left: 50%; top: 44%; transform: translate(-50%,-50%);
+    }
+    .hero-art::before { width: 340px; height: 340px; }
+    .hero-art::after { width: 520px; height: 520px; box-shadow: 0 0 0 80px rgba(15,42,107,.12); }
+    .device-scene { position: relative; height: 320px; max-width: 380px; margin: 0 auto; }
+    .nfc-card {
+      position: absolute; left: 0; top: 24px;
+      width: 66%; height: 292px;
+      background: #fff; color: var(--ink);
+      border-radius: 22px; padding: 24px 20px;
+      transform: rotate(-6deg);
+      box-shadow: 0 24px 48px rgba(10,28,80,.32);
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .nfc-card .card-name { font-size: 1.65rem; font-weight: 800; letter-spacing: -.045em; color: var(--navy); line-height: 1; }
+    .nfc-card .card-copy { font-size: 1.15rem; line-height: 1.2; font-weight: 700; letter-spacing: -.02em; margin-top: 6px; }
+    .nfc-symbol { width: 68px; height: 68px; border-radius: 50%; background: #EDF2FC; color: var(--cobalt); display: grid; place-items: center; }
+    .nfc-symbol svg { width: 40px; height: 40px; }
+    .card-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .75rem; color: var(--muted); border-top: 1px solid var(--line-soft); padding-top: 12px; font-weight: 600; }
+    .phone {
+      position: absolute; right: 2px; bottom: 0;
+      width: 39%; height: 80%;
+      background: #0F172A; border: 1px solid rgba(255,255,255,.35);
+      border-radius: 30px; padding: 8px;
+      transform: rotate(9deg);
+      box-shadow: 0 24px 40px rgba(10,28,80,.4);
+    }
+    .phone-screen {
+      height: 100%; border-radius: 22px; background: #F1F5F9;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      text-align: center; padding: 16px 10px; position: relative;
+    }
+    .phone-screen::before { content: ""; position: absolute; top: 9px; width: 42px; height: 6px; background: #0F172A; border-radius: 8px; }
+    .phone-icon { width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center; background: var(--cobalt); color: white; margin-bottom: 14px; }
+    .phone-icon svg { width: 30px; height: 30px; }
+    .phone-screen strong { display: block; font-size: 1rem; line-height: 1.2; color: var(--ink); letter-spacing: -.02em; }
+    .phone-screen small { display: block; margin-top: 8px; font-size: .72rem; line-height: 1.35; color: var(--muted); }
+    .art-caption { position: relative; z-index: 1; margin-top: 36px; text-align: center; color: #fff; font-size: .92rem; font-weight: 500; }
+
+    section.section { padding: 80px 0; }
+    .white-band { background: #fff; border-block: 1px solid var(--line-soft); }
+    h2 { font-size: clamp(2rem, 3.6vw, 2.85rem); font-weight: 750; font-weight: 700; }
+    .about-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 72px; }
+    .about-copy p + p { margin-top: 18px; }
+    .about-copy .lead { font-size: 1.3rem; line-height: 1.5; color: var(--ink); letter-spacing: -.01em; }
+    .capabilities { display: grid; grid-template-columns: repeat(3,1fr); gap: 20px; margin-top: 52px; }
+    .capability { background: var(--bg); border: 1px solid var(--line-soft); border-radius: 16px; padding: 26px; }
+    .icon { width: 44px; height: 44px; border-radius: 12px; background: #E7EEFC; color: var(--cobalt); display: grid; place-items: center; margin-bottom: 18px; }
+    .icon svg { width: 24px; height: 24px; }
+    h3 { font-size: 1.2rem; letter-spacing: -.015em; margin-bottom: 10px; }
+    .capability p { font-size: .96rem; }
+
+    .product {
+      background: #fff; border: 1px solid var(--line-soft); border-radius: 24px;
+      padding: 48px; margin-top: 36px;
+      display: grid; grid-template-columns: 1.2fr .8fr; gap: 48px;
+      box-shadow: 0 12px 32px rgba(30,41,59,.04);
+    }
+    .product-top { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 20px; }
+    .product h3.product-name { margin: 0; font-size: 2.3rem; letter-spacing: -.045em; color: var(--navy); font-weight: 800; }
+    .tag { background: #E7EEFC; color: var(--navy); border-radius: 999px; padding: 5px 12px; font-size: .8rem; font-weight: 650; font-weight: 600; }
+    .product h4 { margin: 0 0 14px; font-size: 1.45rem; line-height: 1.25; letter-spacing: -.025em; color: var(--ink); }
+    .product p { max-width: 38rem; }
+    .audience { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 24px 0 0; list-style: none; }
+    .audience li { border: 1px solid var(--line); border-radius: 999px; padding: 5px 14px; font-size: .9rem; color: var(--text); }
+    .product-side { background: var(--bg); border-radius: 18px; padding: 30px; }
+    .steps { list-style: none; counter-reset: step; margin: 22px 0 0; padding: 0; display: grid; gap: 24px; }
+    .steps li { counter-increment: step; position: relative; padding-left: 48px; }
+    .steps li::before {
+      content: counter(step); position: absolute; left: 0; top: 0;
+      width: 32px; height: 32px; border-radius: 50%;
+      background: var(--cobalt); color: #fff;
+      display: grid; place-items: center; font-size: .9rem; font-weight: 700;
+    }
+    .steps strong { display: block; color: var(--ink); font-size: 1rem; }
+    .steps span { display: block; margin-top: 3px; font-size: .94rem; line-height: 1.5; }
+    .app-note {
+      grid-column: 1 / -1; border-top: 1px solid var(--line-soft); padding-top: 28px;
+      display: flex; align-items: center; gap: 18px;
+    }
+    .app-note .icon { margin: 0; flex: none; }
+    .app-note p { max-width: none; font-size: 1rem; }
+    .app-note strong { color: var(--ink); }
+
+    .contact {
+      background: var(--navy); color: #fff; border-radius: 24px;
+      padding: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center;
+    }
+    .contact h2 { color: #fff; }
+    .contact .eyebrow { color: #D6E2FF; }
+    .contact p { color: #E2E8F0; }
+    .contact-details { background: #fff; border-radius: 18px; padding: 32px; color: var(--text); }
+    .contact-details dl { margin: 0; }
+    .contact-details dt { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; color: var(--muted); }
+    .contact-details dd { margin: 4px 0 0; color: var(--ink); font-weight: 600; }
+    .contact-details .email { display: inline; font-size: clamp(.98rem, 1.8vw, 1.18rem); overflow-wrap: anywhere; }
+    @media (max-width: 620px) { .contact-details .email { font-size: .9rem; letter-spacing: -.025em; } .product-side, .contact-details { padding: 22px 14px; } }
+    .contact-details .divider { border: 0; border-top: 1px solid var(--line-soft); margin: 20px 0; }
+    .contact .btn-primary { margin-top: 28px; background: #fff; color: var(--navy); }
+    .contact .btn-primary:hover { background: #E7EEFC; }
+    .contact a:focus-visible { outline-color: #fff; }
+    .contact .contact-details a:focus-visible { outline-color: var(--cobalt); }
+
+    footer { background: #fff; border-top: 1px solid var(--line-soft); padding: 32px 0 40px; margin-top: 0; font-size: .9rem; color: var(--muted); }
+    .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
+    footer a { color: var(--cobalt); font-weight: 600; }
+    .privacy { border-top: 1px solid var(--line-soft); margin-top: 24px; padding-top: 20px; }
+    .privacy h2 { font-size: 1rem; letter-spacing: 0; margin-bottom: 6px; }
+    .privacy p { margin: 0; max-width: 70rem; font-size: .9rem; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; gap: 44px; padding: 56px 0; }
+      .hero-art { max-width: 560px; width: 100%; margin-inline: auto; }
+      .about-grid, .product, .contact { grid-template-columns: 1fr; gap: 28px; }
+      .product, .contact { padding: 32px; }
+    }
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .wrap { width: calc(100% - 32px); }
+      html { scroll-padding-top: 128px; }
+      .header-inner { flex-direction: column; align-items: stretch; gap: 0; padding-top: 14px; }
+      .brand { font-size: 1.05rem; }
+      .brand img { width: 32px; height: 32px; }
+      nav ul { justify-content: space-between; gap: 12px; padding: 6px 0 8px; }
+      nav a { font-size: .94rem; }
+      .hero { padding: 44px 0 48px; }
+      h1 { font-size: clamp(2.6rem, 12vw, 3.6rem); }
+      .lede { font-size: 1.08rem; margin-top: 22px; }
+      .actions { gap: 10px; margin-top: 28px; }
+      .hero .actions .btn { flex: 1 1 auto; padding-inline: 18px; }
+      .hero-art { padding: 32px 20px 22px; border-radius: 22px; }
+      .device-scene { height: 290px; }
+      .nfc-card { height: 262px; }
+      .nfc-card { padding: 20px 16px; top: 18px; border-radius: 18px; }
+      .nfc-card .card-name { font-size: 1.35rem; }
+      .nfc-card .card-copy { font-size: 1rem; }
+      .nfc-symbol { width: 54px; height: 54px; }
+      .card-bottom { font-size: .62rem; }
+      .art-caption { margin-top: 24px; }
+      section.section { padding: 52px 0; }
+      .capabilities { grid-template-columns: 1fr; gap: 14px; margin-top: 32px; }
+      .product, .contact { padding: 24px 20px; border-radius: 20px; }
+      .product-side, .contact-details { padding: 22px 20px; }
+      .app-note { align-items: flex-start; }
+      .footer-inner { align-items: flex-start; flex-direction: column; gap: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><img src="favicon.svg" alt="" width="36" height="36">Morgan Specialty Designs</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow">Dallas, Texas</span>
+        <h1>Thoughtful products.<span>Simple connections.</span></h1>
+        <p class="lede">Morgan Specialty Designs, LLC is a Texas company that designs and makes NFC-enabled products, starting with GuestTap.</p>
+        <p class="hero-sub">We bring together 3D printing and near-field communication to make everyday interactions easier, one tap at a time.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#products">Explore our products <span aria-hidden="true">→</span></a>
+          <a class="btn btn-secondary" href="#about">About the company</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="device-scene" role="img" aria-label="Illustration of a smartphone tapping a GuestTap card to join Wi-Fi">
+          <div class="nfc-card" aria-hidden="true">
+            <div class="card-name">GuestTap</div>
+            <div class="nfc-symbol">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 8.5a7 7 0 0 1 0 7M10 5.5a12 12 0 0 1 0 13M14 3a16 16 0 0 1 0 18M18 6a10 10 0 0 1 0 12"/></svg>
+            </div>
+            <div>
+              <div class="card-copy">Tap here for Wi-Fi</div>
+              <div class="card-bottom"><span>NFC Wi-Fi</span></div>
+            </div>
+          </div>
+          <div class="phone" aria-hidden="true">
+            <div class="phone-screen">
+              <div class="phone-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8.5a15 15 0 0 1 20 0M5 12a10.5 10.5 0 0 1 14 0M8.5 15.5a5.5 5.5 0 0 1 7 0"/><circle cx="12" cy="19" r=".6" fill="currentColor"/></svg>
+              </div>
+              <strong>Join Wi-Fi</strong>
+              <small>One tap.<br>No typing passwords.</small>
+            </div>
+          </div>
+        </div>
+        <p class="art-caption">GuestTap by Morgan Specialty Designs</p>
+      </div>
+    </div>
+
+    <section class="section white-band" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <div>
+            <span class="eyebrow">About</span>
+            <h2 id="about-title">A family name.<br>A hands-on company.</h2>
+          </div>
+          <div class="about-copy">
+            <p class="lead">Morgan Specialty Designs takes its name from Morgan Specialties, the branding business run by our founder Jonathan Morgan's mother.</p>
+            <p>Inspired by that family history, we design and produce our products in-house in Dallas, Texas, combining 3D printing with NFC technology.</p>
+            <p>Our first product, GuestTap, puts that approach to work in a familiar moment: welcoming someone into a home or business and helping them get online.</p>
+          </div>
+        </div>
+        <div class="capabilities">
+          <div class="capability">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 17l9 5 9-5"/></svg></div>
+            <h3>3D printing</h3>
+            <p>We design and produce the physical products ourselves, turning each design into a finished object.</p>
+          </div>
+          <div class="capability">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 8.5a7 7 0 0 1 0 7M10 5.5a12 12 0 0 1 0 13M14 3a16 16 0 0 1 0 18M18 6a10 10 0 0 1 0 12"/></svg></div>
+            <h3>NFC technology</h3>
+            <p>Near-field communication lets a smartphone interact with a product through a simple, close-range tap.</p>
+          </div>
+          <div class="capability">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>Made in Dallas</h3>
+            <p>Design and production happen in-house, based in Dallas, Texas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products" aria-labelledby="products-title">
+      <div class="wrap">
+        <span class="eyebrow">Products</span>
+        <h2 id="products-title">Hospitality, made simpler.</h2>
+        <article class="product" aria-labelledby="guesttap-title">
+          <div>
+            <div class="product-top">
+              <h3 class="product-name" id="guesttap-title">GuestTap</h3>
+              <span class="tag">NFC Wi-Fi card</span>
+            </div>
+            <h4>A simpler way to share your Wi&#8209;Fi.</h4>
+            <p>GuestTap is an NFC tap-to-join Wi-Fi card. Guests tap their phone to join your Wi&#8209;Fi, with no typing passwords.</p>
+            <p style="margin-top:14px">It's designed for hosts, rentals, and small businesses that want to make sharing a Wi&#8209;Fi connection straightforward and welcoming.</p>
+            <ul class="audience" aria-label="Who GuestTap is for">
+              <li>Hosts</li>
+              <li>Rentals</li>
+              <li>Small businesses</li>
+            </ul>
+            <div class="actions">
+              <a class="btn btn-primary" href="https://guesttapwifi.com">Visit GuestTap <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="product-side">
+            <h3>How GuestTap works</h3>
+            <ol class="steps">
+              <li><strong>Set up your card</strong><span>The host programs the GuestTap card with their Wi-Fi details.</span></li>
+              <li><strong>Place it within reach</strong><span>Put the card somewhere guests will find it, such as an entryway or counter.</span></li>
+              <li><strong>Guests tap to connect</strong><span>A guest holds their phone near the card and confirms the prompt to join.</span></li>
+            </ol>
+          </div>
+          <div class="app-note">
+            <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg></div>
+            <p><strong>The GuestTap companion app for Android and iOS</strong> is being prepared for release on Google Play and the Apple App Store. It helps hosts program their GuestTap cards.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title" style="padding-top:0">
+      <div class="wrap">
+        <div class="contact">
+          <div>
+            <span class="eyebrow">Contact</span>
+            <h2 id="contact-title">Let's get in touch.</h2>
+            <p style="margin-top:18px">Have a question about GuestTap or Morgan Specialty Designs? We'd be glad to hear from you.</p>
+            <a class="btn btn-primary" href="mailto:jonathan@morganspecialtydesigns.com">Send an email <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="contact-details">
+            <dl>
+              <dt>Email</dt>
+              <dd><a class="email" href="mailto:jonathan@morganspecialtydesigns.com">jonathan@morganspecialtydesigns.com</a></dd>
+            </dl>
+            <dl style="margin-top:20px">
+              <dt style="border-top:1px solid var(--line-soft);padding-top:20px">Location</dt>
+              <dd>Dallas, Texas</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-inner">
+        <p>© 2026 Morgan Specialty Designs, LLC. All rights reserved.</p>
+        <a href="#privacy">Privacy</a>
+      </div>
+      <section class="privacy" id="privacy" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacy</h2>
+        <p>This website collects no personal data and uses no cookies or analytics. If you email us, we use the information you provide only to respond to your message. Our hosting provider, GitHub Pages, may record standard server logs; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Websites we link to have their own privacy practices.</p>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>
